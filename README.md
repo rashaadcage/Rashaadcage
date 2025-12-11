@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Hi, I'm Rashaad Cage  
+### IT • Cybersecurity • Data Analytics
 
-<!--
-**rashaadcage/Rashaadcage** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT-driven analyst with experience in cybersecurity threat detection, SQL analytics, and operational performance analysis.  
+I focus on solving real problems using data, automation, and system log investigation.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills & Technologies
+**Languages:** SQL, Python  
+**Tools:** Excel, Power BI, GitHub  
+**Cybersecurity:** Log Analysis, SIEM Concepts, Threat Detection  
+**IT Knowledge:** Troubleshooting, System Monitoring
+
+---
+
+## 📂 Featured Projects
+
+### 🔹 Delivery Performance Analytics Dashboard  
+KPI analysis, SQL queries, visuals, logistics insights  
+➡️ *GitHub Link*
+
+### 🔹 Cybersecurity Log Analysis & Threat Detection  
+Threat identification, log parsing, incident reporting  
+➡️ *GitHub Link*
+
+---
+
+## 🚀 What I'm Working Toward  
+- Entry-level **IT Analyst**, **Cybersecurity Analyst**, or **Data Analyst** role  
+- Building stronger automation & dashboard projects  
+- Gaining hands-on professional experience in security & analytics
+
+---
+
+## 📫 Contact  
+**Email:** rcage55@gmail.com 
+**GitHub:** github.com/rashaadcage
